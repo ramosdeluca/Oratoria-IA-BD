@@ -105,6 +105,7 @@ ${text}
         /* ===============================
            COURSE
         ============================== */
+
         const { data: course, error: courseError } = await supabase
             .from("courses")
             .insert({ title: courseJson.course_title })
